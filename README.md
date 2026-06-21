@@ -199,97 +199,69 @@ Offer cashback and discounts on e-wallet transactions to increase digital adopti
 
 ## 1. Branch Performance Analysis
 
-* Revenue Comparison by Branch
-* Gross Income Comparison by Branch
-* Customer Rating by Branch
+- Revenue Comparison by Branch
+- Gross Income Comparison by Branch
+- Customer Rating by Branch
 
-Add Image Link Here:
-
-```markdown
 ![Branch Analysis](./Visuals/Count_Plot_of_Payments_by_Branch.png)
 ![Branch Analysis](./Visuals/CountPlot_of_Customer_type_by_Branch.png)
-```
 
 ---
 
 ## 2. City Performance Analysis
 
-* Revenue Comparison by City
-* Quantity Sold by City
-* Customer Rating by City
+- Revenue Comparison by City
+- Quantity Sold by City
+- Customer Rating by City
 
-Add Image Link Here:
-
-```markdown
 ![City Analysis](./Visuals/Total_Distribution_By_Branch.png)
-```
 
 ---
 
 ## 3. Customer Type Analysis
 
-* Member vs Normal Customer Comparison
-* Revenue Contribution by Customer Type
+- Member vs Normal Customer Comparison
+- Revenue Contribution by Customer Type
 
-Add Image Link Here:
-
-```markdown
 ![Customer Type Analysis](./Visuals/CountPlot_for_Branch_with_Customer_type.png)
-```
 
 ---
 
 ## 4. Gender Analysis
 
-* Revenue Comparison by Gender
-* Average Transaction Value by Gender
+- Revenue Comparison by Gender
+- Average Transaction Value by Gender
 
-Add Image Link Here:
-
-```markdown
 ![Gender Analysis](./Visuals/Count_Plot_of_Payments_with_Gender.png)
 ![Gender Analysis](./Visuals/CountPlot_Of_Product_Line_with_Gender.png)
-```
 
 ---
 
 ## 5. Product Line Analysis
 
-* Revenue by Product Category
-* Quantity Sold by Product Category
-* Product Category Rating Analysis
+- Revenue by Product Category
+- Quantity Sold by Product Category
+- Product Category Rating Analysis
 
-Add Image Link Here:
-
-```markdown
 ![Product Analysis](./Visuals/CountPlot_Of_Product_Line.png)
 ![Product Analysis](./Visuals/Quantity_Distribution_By_Product_Line.png)
-```
 
 ---
 
 ## 6. Payment Analysis
 
-* Payment Method Distribution
-* Revenue by Payment Method
+- Payment Method Distribution
+- Revenue by Payment Method
 
-Add Image Link Here:
-
-```markdown
 ![Payment Analysis](./Visuals/Count_Plot_of_Payments.png)
-```
 
 ---
 
 ## 7. Correlation Heatmap
 
-* Numerical Feature Correlation Analysis
+- Numerical Feature Correlation Analysis
 
-Add Image Link Here:
-
-```markdown
 ![Correlation Heatmap](./Visuals/HeatMap.png)
-```
 
 ---
 
